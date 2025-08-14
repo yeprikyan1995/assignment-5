@@ -1,0 +1,8 @@
+{
+  "files.associations": {
+    "*.py": "python",
+    "*.json": "python",
+    "*.java": "java",
+    "xstring": "cpp"
+  }
+}
